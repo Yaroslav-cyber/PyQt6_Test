@@ -1,0 +1,23 @@
+QPushButton {
+    padding: 10px;
+    font-size: 14px;
+    border: 2px solid #888;
+    border-radius: 6px;
+    background: #e8e8e8;
+}
+
+QPushButton:hover {
+    background: #d5d5d5;
+}
+
+QPushButton:checked {
+    background: #A5C9FF;
+    border: 2px solid #4D96FF;
+    font-weight: bold;
+}
+
+QLabel {
+    padding: 10px;
+    border: 1px solid #aaa;
+    font-size: 12px;
+}
